@@ -36,7 +36,7 @@ public class GenerateSequence {
  * We have two pointers:
  * - high = 100
  * - low = 10
- * After every iteration:
+ * After every iteration:   
  * - high -= 10
  * - low += 10
  * We alternate printing high and low.
